@@ -19,3 +19,9 @@ precision=TP/(TP+FP), recall=TP/(TP+FN), F1=2PR/(P+R); exact span/type matching 
 5. Clean rerun representative cases; report actual command, date and outcome. No fabricated pass.
 
 A below-threshold model can be an honest completed evaluation; do not recommend release if target fails. Mandatory safety/source/reproducibility failures are incomplete until resolved.
+
+## Participant completion gate
+
+200 document results (100 held-out × two modes); ≥95% email/phone recall and ≥90% overall precision for proposed pilot; report misses and clean false positives; no real PII.
+
+Validate the [output contract](../templates/OUTPUT_CONTRACT.md). Pilot targets are decision rules, not achieved results. Retain full failure denominators.

@@ -14,6 +14,7 @@ Is the proposed redaction pipeline sufficiently reliable for a limited human-rev
 120 entirely fictional short documents with labelled spans for email, phone, reference ID and name; 20 development and 100 held-out. No real people, clinical records, live AI submission or re-identification claims.
 
 ## Start here
+- **[Participant checklist — follow in order](project/PARTICIPANT_CHECKLIST.md)**: input validation, work sequence, evidence contract and success gate. 
 - [Data download and access guide](data/DOWNLOAD_GUIDE.md) — exact files, direct and alternative routes, local paths, rights and data readiness checks.
 - [Getting started](project/GETTING_STARTED.md) — prerequisites, setup and first checkpoint.
 
@@ -47,7 +48,7 @@ Follow [practical walkthrough](project/PRACTICAL_WALKTHROUGH.md) and [requiremen
 | D3 | outputs/redacted.jsonl; outputs/metrics.csv | 100 held-out docs, per-category TP/FP/FN and leak count; no raw label values in public logs. |
 | D4 | reports/privacy_assessment.md | Error review, target results and limited pilot/no-pilot recommendation. |
 
-See [detailed handover requirements](project/DELIVERABLES.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
+See [detailed handover requirements](project/DELIVERABLES.md) and [exact output fields and blank schemas](templates/OUTPUT_CONTRACT.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
 
 ## Success criteria
 | ID | Acceptance evidence |

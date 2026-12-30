@@ -1,0 +1,32 @@
+{
+  "inputs": [
+    [
+      "data/samples/documents.jsonl",
+      "jsonl",
+      120,
+      [
+        "doc_id",
+        "split",
+        "text"
+      ]
+    ],
+    [
+      "data/samples/annotations.jsonl",
+      "jsonl",
+      255,
+      [
+        "doc_id",
+        "entity_type",
+        "start",
+        "end",
+        "text"
+      ]
+    ],
+    [
+      "data/samples/fixture_rules.md",
+      "text",
+      1,
+      []
+    ]
+  ]
+}
