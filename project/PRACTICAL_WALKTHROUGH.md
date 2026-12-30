@@ -5,6 +5,15 @@ This is step-by-step guidance, not completed solution code. 120 entirely fiction
 ## Phase 0 — make inputs ready
 Open DEV001 in documents.jsonl and matching annotations. Compare text[start:end] with label text; verify clean controls have no annotation. Complete [source manifest](../data/metadata/SOURCE_MANIFEST.md); record file hashes, field mapping and baseline counts before selecting evaluation examples.
 
+### First practical check: verify labels and split
+Run from repository root:
+
+```sh
+python -c "import json; d=[json.loads(x) for x in open('data/samples/documents.jsonl')]; a=[json.loads(x) for x in open('data/samples/annotations.jsonl')]; print(len(d),len(a)); lookup={x['doc_id']:x['text'] for x in d}; print(all(lookup[x['doc_id']][x['start']:x['end']]==x['text'] for x in a))"
+```
+
+Expect 120 documents, 20 development and 100 held-out (derive actual annotation count yourself). Use only development text to design detection; compare output spans with annotations later. Start with DEV001, then one clean control. Preserve plain text and replace spans from right to left to avoid offsets shifting; record placeholder type and count. Never use reference spans to implement detection.
+
 ## Phase 1 — Prepare
 
 Open documents and annotations. Confirm labels match substrings and no real personal data. Keep held-out annotations unavailable to detector and separate from development.
