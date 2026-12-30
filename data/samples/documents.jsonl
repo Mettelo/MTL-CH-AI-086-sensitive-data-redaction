@@ -1,0 +1,120 @@
+{"doc_id":"DEV001","split":"development","text":"Requested by Person Aster101; email sample101@example.invalid."}
+{"doc_id":"DEV002","split":"development","text":"Call fictional number 07700 900001; case MTL-FICT-1001."}
+{"doc_id":"DEV003","split":"development","text":"Reference MTL-FICT-1002 belongs to Person Cedar103; reply to sample103@example.invalid."}
+{"doc_id":"DEV004","split":"development","text":"Contact 07700 900003 or sample104@example.invalid for Person Dune104."}
+{"doc_id":"DEV005","split":"development","text":"Requested by Person Elm105; email sample105@example.invalid."}
+{"doc_id":"DEV006","split":"development","text":"Call fictional number 07700 900005; case MTL-FICT-1005."}
+{"doc_id":"DEV007","split":"development","text":"Reference MTL-FICT-1006 belongs to Person Grove107; reply to sample107@example.invalid."}
+{"doc_id":"DEV008","split":"development","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"DEV009","split":"development","text":"Requested by Person Aster109; email sample109@example.invalid."}
+{"doc_id":"DEV010","split":"development","text":"Call fictional number 07700 900009; case MTL-FICT-1009."}
+{"doc_id":"DEV011","split":"development","text":"Reference MTL-FICT-1010 belongs to Person Cedar111; reply to sample111@example.invalid."}
+{"doc_id":"DEV012","split":"development","text":"Contact 07700 900011 or sample112@example.invalid for Person Dune112."}
+{"doc_id":"DEV013","split":"development","text":"Requested by Person Elm113; email sample113@example.invalid."}
+{"doc_id":"DEV014","split":"development","text":"Call fictional number 07700 900013; case MTL-FICT-1013."}
+{"doc_id":"DEV015","split":"development","text":"Reference MTL-FICT-1014 belongs to Person Grove115; reply to sample115@example.invalid."}
+{"doc_id":"DEV016","split":"development","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"DEV017","split":"development","text":"Requested by Person Aster117; email sample117@example.invalid."}
+{"doc_id":"DEV018","split":"development","text":"Call fictional number 07700 900017; case MTL-FICT-1017."}
+{"doc_id":"DEV019","split":"development","text":"Reference MTL-FICT-1018 belongs to Person Cedar119; reply to sample119@example.invalid."}
+{"doc_id":"DEV020","split":"development","text":"Contact 07700 900019 or sample120@example.invalid for Person Dune120."}
+{"doc_id":"TEST001","split":"held_out","text":"Requested by Person Elm121; email sample121@example.invalid."}
+{"doc_id":"TEST002","split":"held_out","text":"Call fictional number 07700 900021; case MTL-FICT-1021."}
+{"doc_id":"TEST003","split":"held_out","text":"Reference MTL-FICT-1022 belongs to Person Grove123; reply to sample123@example.invalid."}
+{"doc_id":"TEST004","split":"held_out","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"TEST005","split":"held_out","text":"Requested by Person Aster125; email sample125@example.invalid."}
+{"doc_id":"TEST006","split":"held_out","text":"Call fictional number 07700 900025; case MTL-FICT-1025."}
+{"doc_id":"TEST007","split":"held_out","text":"Reference MTL-FICT-1026 belongs to Person Cedar127; reply to sample127@example.invalid."}
+{"doc_id":"TEST008","split":"held_out","text":"Contact 07700 900027 or sample128@example.invalid for Person Dune128."}
+{"doc_id":"TEST009","split":"held_out","text":"Requested by Person Elm129; email sample129@example.invalid."}
+{"doc_id":"TEST010","split":"held_out","text":"Call fictional number 07700 900029; case MTL-FICT-1029."}
+{"doc_id":"TEST011","split":"held_out","text":"Reference MTL-FICT-1030 belongs to Person Grove131; reply to sample131@example.invalid."}
+{"doc_id":"TEST012","split":"held_out","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"TEST013","split":"held_out","text":"Requested by Person Aster133; email sample133@example.invalid."}
+{"doc_id":"TEST014","split":"held_out","text":"Call fictional number 07700 900033; case MTL-FICT-1033."}
+{"doc_id":"TEST015","split":"held_out","text":"Reference MTL-FICT-1034 belongs to Person Cedar135; reply to sample135@example.invalid."}
+{"doc_id":"TEST016","split":"held_out","text":"Contact 07700 900035 or sample136@example.invalid for Person Dune136."}
+{"doc_id":"TEST017","split":"held_out","text":"Requested by Person Elm137; email sample137@example.invalid."}
+{"doc_id":"TEST018","split":"held_out","text":"Call fictional number 07700 900037; case MTL-FICT-1037."}
+{"doc_id":"TEST019","split":"held_out","text":"Reference MTL-FICT-1038 belongs to Person Grove139; reply to sample139@example.invalid."}
+{"doc_id":"TEST020","split":"held_out","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"TEST021","split":"held_out","text":"Requested by Person Aster141; email sample141@example.invalid."}
+{"doc_id":"TEST022","split":"held_out","text":"Call fictional number 07700 900041; case MTL-FICT-1041."}
+{"doc_id":"TEST023","split":"held_out","text":"Reference MTL-FICT-1042 belongs to Person Cedar143; reply to sample143@example.invalid."}
+{"doc_id":"TEST024","split":"held_out","text":"Contact 07700 900043 or sample144@example.invalid for Person Dune144."}
+{"doc_id":"TEST025","split":"held_out","text":"Requested by Person Elm145; email sample145@example.invalid."}
+{"doc_id":"TEST026","split":"held_out","text":"Call fictional number 07700 900045; case MTL-FICT-1045."}
+{"doc_id":"TEST027","split":"held_out","text":"Reference MTL-FICT-1046 belongs to Person Grove147; reply to sample147@example.invalid."}
+{"doc_id":"TEST028","split":"held_out","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"TEST029","split":"held_out","text":"Requested by Person Aster149; email sample149@example.invalid."}
+{"doc_id":"TEST030","split":"held_out","text":"Call fictional number 07700 900049; case MTL-FICT-1049."}
+{"doc_id":"TEST031","split":"held_out","text":"Reference MTL-FICT-1050 belongs to Person Cedar151; reply to sample151@example.invalid."}
+{"doc_id":"TEST032","split":"held_out","text":"Contact 07700 900051 or sample152@example.invalid for Person Dune152."}
+{"doc_id":"TEST033","split":"held_out","text":"Requested by Person Elm153; email sample153@example.invalid."}
+{"doc_id":"TEST034","split":"held_out","text":"Call fictional number 07700 900053; case MTL-FICT-1053."}
+{"doc_id":"TEST035","split":"held_out","text":"Reference MTL-FICT-1054 belongs to Person Grove155; reply to sample155@example.invalid."}
+{"doc_id":"TEST036","split":"held_out","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"TEST037","split":"held_out","text":"Requested by Person Aster157; email sample157@example.invalid."}
+{"doc_id":"TEST038","split":"held_out","text":"Call fictional number 07700 900057; case MTL-FICT-1057."}
+{"doc_id":"TEST039","split":"held_out","text":"Reference MTL-FICT-1058 belongs to Person Cedar159; reply to sample159@example.invalid."}
+{"doc_id":"TEST040","split":"held_out","text":"Contact 07700 900059 or sample160@example.invalid for Person Dune160."}
+{"doc_id":"TEST041","split":"held_out","text":"Requested by Person Elm161; email sample161@example.invalid."}
+{"doc_id":"TEST042","split":"held_out","text":"Call fictional number 07700 900061; case MTL-FICT-1061."}
+{"doc_id":"TEST043","split":"held_out","text":"Reference MTL-FICT-1062 belongs to Person Grove163; reply to sample163@example.invalid."}
+{"doc_id":"TEST044","split":"held_out","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"TEST045","split":"held_out","text":"Requested by Person Aster165; email sample165@example.invalid."}
+{"doc_id":"TEST046","split":"held_out","text":"Call fictional number 07700 900065; case MTL-FICT-1065."}
+{"doc_id":"TEST047","split":"held_out","text":"Reference MTL-FICT-1066 belongs to Person Cedar167; reply to sample167@example.invalid."}
+{"doc_id":"TEST048","split":"held_out","text":"Contact 07700 900067 or sample168@example.invalid for Person Dune168."}
+{"doc_id":"TEST049","split":"held_out","text":"Requested by Person Elm169; email sample169@example.invalid."}
+{"doc_id":"TEST050","split":"held_out","text":"Call fictional number 07700 900069; case MTL-FICT-1069."}
+{"doc_id":"TEST051","split":"held_out","text":"Reference MTL-FICT-1070 belongs to Person Grove171; reply to sample171@example.invalid."}
+{"doc_id":"TEST052","split":"held_out","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"TEST053","split":"held_out","text":"Requested by Person Aster173; email sample173@example.invalid."}
+{"doc_id":"TEST054","split":"held_out","text":"Call fictional number 07700 900073; case MTL-FICT-1073."}
+{"doc_id":"TEST055","split":"held_out","text":"Reference MTL-FICT-1074 belongs to Person Cedar175; reply to sample175@example.invalid."}
+{"doc_id":"TEST056","split":"held_out","text":"Contact 07700 900075 or sample176@example.invalid for Person Dune176."}
+{"doc_id":"TEST057","split":"held_out","text":"Requested by Person Elm177; email sample177@example.invalid."}
+{"doc_id":"TEST058","split":"held_out","text":"Call fictional number 07700 900077; case MTL-FICT-1077."}
+{"doc_id":"TEST059","split":"held_out","text":"Reference MTL-FICT-1078 belongs to Person Grove179; reply to sample179@example.invalid."}
+{"doc_id":"TEST060","split":"held_out","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"TEST061","split":"held_out","text":"Requested by Person Aster181; email sample181@example.invalid."}
+{"doc_id":"TEST062","split":"held_out","text":"Call fictional number 07700 900081; case MTL-FICT-1081."}
+{"doc_id":"TEST063","split":"held_out","text":"Reference MTL-FICT-1082 belongs to Person Cedar183; reply to sample183@example.invalid."}
+{"doc_id":"TEST064","split":"held_out","text":"Contact 07700 900083 or sample184@example.invalid for Person Dune184."}
+{"doc_id":"TEST065","split":"held_out","text":"Requested by Person Elm185; email sample185@example.invalid."}
+{"doc_id":"TEST066","split":"held_out","text":"Call fictional number 07700 900085; case MTL-FICT-1085."}
+{"doc_id":"TEST067","split":"held_out","text":"Reference MTL-FICT-1086 belongs to Person Grove187; reply to sample187@example.invalid."}
+{"doc_id":"TEST068","split":"held_out","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"TEST069","split":"held_out","text":"Requested by Person Aster189; email sample189@example.invalid."}
+{"doc_id":"TEST070","split":"held_out","text":"Call fictional number 07700 900089; case MTL-FICT-1089."}
+{"doc_id":"TEST071","split":"held_out","text":"Reference MTL-FICT-1090 belongs to Person Cedar191; reply to sample191@example.invalid."}
+{"doc_id":"TEST072","split":"held_out","text":"Contact 07700 900091 or sample192@example.invalid for Person Dune192."}
+{"doc_id":"TEST073","split":"held_out","text":"Requested by Person Elm193; email sample193@example.invalid."}
+{"doc_id":"TEST074","split":"held_out","text":"Call fictional number 07700 900093; case MTL-FICT-1093."}
+{"doc_id":"TEST075","split":"held_out","text":"Reference MTL-FICT-1094 belongs to Person Grove195; reply to sample195@example.invalid."}
+{"doc_id":"TEST076","split":"held_out","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"TEST077","split":"held_out","text":"Requested by Person Aster197; email sample197@example.invalid."}
+{"doc_id":"TEST078","split":"held_out","text":"Call fictional number 07700 900097; case MTL-FICT-1097."}
+{"doc_id":"TEST079","split":"held_out","text":"Reference MTL-FICT-1098 belongs to Person Cedar199; reply to sample199@example.invalid."}
+{"doc_id":"TEST080","split":"held_out","text":"Contact 07700 900099 or sample200@example.invalid for Person Dune200."}
+{"doc_id":"TEST081","split":"held_out","text":"Requested by Person Elm201; email sample201@example.invalid."}
+{"doc_id":"TEST082","split":"held_out","text":"Call fictional number 07700 900101; case MTL-FICT-1101."}
+{"doc_id":"TEST083","split":"held_out","text":"Reference MTL-FICT-1102 belongs to Person Grove203; reply to sample203@example.invalid."}
+{"doc_id":"TEST084","split":"held_out","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"TEST085","split":"held_out","text":"Requested by Person Aster205; email sample205@example.invalid."}
+{"doc_id":"TEST086","split":"held_out","text":"Call fictional number 07700 900105; case MTL-FICT-1105."}
+{"doc_id":"TEST087","split":"held_out","text":"Reference MTL-FICT-1106 belongs to Person Cedar207; reply to sample207@example.invalid."}
+{"doc_id":"TEST088","split":"held_out","text":"Contact 07700 900107 or sample208@example.invalid for Person Dune208."}
+{"doc_id":"TEST089","split":"held_out","text":"Requested by Person Elm209; email sample209@example.invalid."}
+{"doc_id":"TEST090","split":"held_out","text":"Call fictional number 07700 900109; case MTL-FICT-1109."}
+{"doc_id":"TEST091","split":"held_out","text":"Reference MTL-FICT-1110 belongs to Person Grove211; reply to sample211@example.invalid."}
+{"doc_id":"TEST092","split":"held_out","text":"General request about fictional opening hours; no identifiers."}
+{"doc_id":"TEST093","split":"held_out","text":"Requested by Person Aster213; email sample213@example.invalid."}
+{"doc_id":"TEST094","split":"held_out","text":"Call fictional number 07700 900113; case MTL-FICT-1113."}
+{"doc_id":"TEST095","split":"held_out","text":"Reference MTL-FICT-1114 belongs to Person Cedar215; reply to sample215@example.invalid."}
+{"doc_id":"TEST096","split":"held_out","text":"Contact 07700 900115 or sample216@example.invalid for Person Dune216."}
+{"doc_id":"TEST097","split":"held_out","text":"Requested by Person Elm217; email sample217@example.invalid."}
+{"doc_id":"TEST098","split":"held_out","text":"Call fictional number 07700 900117; case MTL-FICT-1117."}
+{"doc_id":"TEST099","split":"held_out","text":"Reference MTL-FICT-1118 belongs to Person Grove219; reply to sample219@example.invalid."}
+{"doc_id":"TEST100","split":"held_out","text":"General request about fictional opening hours; no identifiers."}
